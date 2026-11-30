@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A CSI205TC student portfolio about networking and distributed computing.">
+  <title>CSI205TC Student Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="mark" href="#home">CSI205TC / Portfolio</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <button type="button" id="themeButton" aria-pressed="false">Dark mode</button>
+      </nav>
+    </div>
+  </header>
+  <main id="home" class="shell">
+    <section class="intro" aria-labelledby="name">
+      <p class="subject">Networking and distributed computing</p>
+      <h1 id="name">CSI205TC Student</h1>
+      <p class="lede">I study how programs communicate, how data moves between machines, and how one task can be split across workers.</p>
+      <a class="primary" href="#projects">Explore my coursework <span aria-hidden="true">↓</span></a>
+    </section>
+    <section id="projects" aria-labelledby="projectsHeading">
+      <h2 id="projectsHeading">Selected projects</h2>
+      <div class="projects">
+        <article>
+          <h3>Video over TCP and UDP</h3>
+          <p>Send the same video with two transport protocols and compare frame delivery and timing.</p>
+          <details><summary>Implementation</summary><p>Python sockets carry independently encoded JPEG frames. TCP uses a length header, while UDP uses numbered fragments.</p></details>
+        </article>
+        <article>
+          <h3>Distributed word count</h3>
+          <p>Count one text corpus with Hadoop MapReduce and Apache Spark, then check that the results agree.</p>
+          <details><summary>Implementation</summary><p>Hadoop Streaming uses a mapper and reducer. Spark uses an RDD pipeline with <code>reduceByKey</code>.</p></details>
+        </article>
+        <article>
+          <h3>Wine classification</h3>
+          <p>Train a Spark MLlib random forest to predict the cultivar from chemical measurements.</p>
+          <details><summary>Implementation</summary><p>A stratified split preserves representation of all three classes for evaluation.</p></details>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="about" aria-labelledby="aboutHeading">
+      <h2 id="aboutHeading">About this portfolio</h2>
+      <p>I built this static page for CSI205TC. It brings together the coursework experiments and provides a page for observing HTTPS and the route a browser takes to reach it.</p>
+    </section>
+  </main>
+  <footer class="footer shell">Xi’an Jiaotong-Liverpool University · CSI205TC</footer>
+</body>
+</html>
